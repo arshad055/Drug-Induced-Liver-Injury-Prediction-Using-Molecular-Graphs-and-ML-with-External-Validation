@@ -1,0 +1,14 @@
+{
+  "method": "optuna_tpe",
+  "best_value": 0.7177489177489177,
+  "params": {
+    "lr": 0.00013059804941873383,
+    "weight_decay": 1.1290337641647091e-06,
+    "hidden_dim": 128,
+    "num_layers": 3,
+    "dropout": 0.2732767194777409,
+    "optimizer_name": "adam",
+    "batch_size": 16,
+    "heads": 8
+  }
+}
